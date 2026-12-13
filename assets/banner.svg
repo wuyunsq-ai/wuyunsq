@@ -48,17 +48,6 @@
       <circle cx="818" cy="118" r="1.8"/>
     </g>
 
-    <!-- 竖排落款 -->
-    <g transform="translate(1104 196)">
-      <text x="0" y="0" text-anchor="middle"
-            font-family="'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',Georgia,serif"
-            font-size="19" fill="#1C1B18" fill-opacity="0.5" letter-spacing="7">雾韵</text>
-      <line x1="0" y1="18" x2="0" y2="86" stroke="#1C1B18" stroke-opacity="0.14"/>
-      <text x="0" y="108" text-anchor="middle"
-            font-family="'SF Mono',Menlo,Consolas,monospace"
-            font-size="10" fill="#1C1B18" fill-opacity="0.36" letter-spacing="2.4">WUYUN</text>
-    </g>
-
     <!-- 左侧标识 -->
     <g transform="translate(78 118)">
       <rect x="0" y="0" width="60" height="60" rx="16" fill="none" stroke="#A8322A" stroke-opacity="0.42"/>
@@ -79,7 +68,7 @@
 
     <text x="80" y="332"
           font-family="'PingFang SC','Microsoft YaHei',-apple-system,sans-serif"
-          font-size="14.5" fill="#1C1B18" fill-opacity="0.62">自研大模型「启元」 · 自建站点矩阵 · 一个人维护的全栈</text>
+          font-size="14.5" fill="#1C1B18" fill-opacity="0.62">自研大模型「启元」 · 网关 · 社区 · 平台，全部自建</text>
   </g>
 
   <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="18" fill="none" stroke="#1C1B18" stroke-opacity="0.09"/>
