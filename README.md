@@ -6,7 +6,7 @@
 
 <strong>雾韵社区</strong> · WUYUN COMMUNITY
 
-<a href="https://github.com/wuyunsq-ai/qiyuan-ai/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/%E5%90%AF%E5%85%83-3.8.1-a8322a?style=flat-square" alt="version"></a>
+<a href="https://github.com/wuyunsq-ai/qiyuan-ai/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/%E5%90%AF%E5%85%83-3.9-a8322a?style=flat-square" alt="version"></a>
 <a href="https://github.com/wuyunsq-ai/qiyuan-ai/blob/main/docs/EVAL.md"><img src="https://img.shields.io/badge/eval-236%2F240%20%C2%B7%2098.3%25-3f6b4f?style=flat-square" alt="eval"></a>
 <a href="#%E7%AB%99%E7%82%B9%E7%9F%A9%E9%98%B5"><img src="https://img.shields.io/badge/sites-5-1c1b18?style=flat-square" alt="sites"></a>
 <a href="#%E6%8A%80%E8%83%BD%E6%A1%A3"><img src="https://img.shields.io/badge/skills-9-7f6a3f?style=flat-square" alt="skills"></a>
@@ -45,12 +45,12 @@
 
 ## 启元
 
-自研大模型，对外只有一个口径：**雾韵社区研发团队开发，v3.8.1，分 Flash 与 Pro 两档**。
+自研大模型，对外只有一个口径：**雾韵社区研发团队开发，v3.9，分 Flash 与 Pro 两档**。
 
 | | 定位 | 上游档位 |
 | :--- | :--- | :--- |
-| **启元 3.8.1 Flash** | 日常问答、结构化输出、写代码。绝大多数场景够用 | 快档 |
-| **启元 3.8.1 Pro** | 长推理、复杂画面、需要多想一步的活 | 强档 |
+| **启元 3.9 Flash** | 日常问答、结构化输出、写代码。绝大多数场景够用 | 快档 |
+| **启元 3.9 Pro** | 长推理、复杂画面、需要多想一步的活 | 强档 |
 
 内部评测集 80 题 × 8 维度 × 3 轮（240 次请求）：**236/240 通过，98.3%**，p50 延迟 2.47s。评测集构成与判定器在 [`docs/EVAL.md`](https://github.com/wuyunsq-ai/qiyuan-ai/blob/main/docs/EVAL.md)，数字是自测，不构成与其他模型的横向对比。
 
@@ -98,4 +98,4 @@
 | 微信 | `lifeztq` |
 | 安全问题 | 请不要开公开 issue，走 [`SECURITY.md`](https://github.com/wuyunsq-ai/qiyuan-ai/blob/main/docs/SECURITY.md) 里的联系方式 |
 
-<div align="center"><sub>雾韵社区 · 启元 v3.8.1 · 以「跑得通」为验收标准</sub></div>
+<div align="center"><sub>雾韵社区 · 启元 v3.9 · 以「跑得通」为验收标准</sub></div>
